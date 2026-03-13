@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE31B9E-5FA8-1175-D943-DFCACFD016B8}|ContatosService.Infrastructure\\ContatosService.Infrastructure.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.infrastructure\\repositories\\contatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE31B9E-5FA8-1175-D943-DFCACFD016B8}|ContatosService.Infrastructure\\ContatosService.Infrastructure.csproj|solutionrelative:contatosservice.infrastructure\\repositories\\contatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC179B-5AA6-711D-753A-D78C8EA47F72}|ContatosService.Application\\ContatosService.Application.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.application\\services\\contatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC179B-5AA6-711D-753A-D78C8EA47F72}|ContatosService.Application\\ContatosService.Application.csproj|solutionrelative:contatosservice.application\\services\\contatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E74D17-51AC-609C-FB10-A2EFE1231A2B}|ContatosService.Domain\\ContatosService.Domain.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.domain\\entities\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E74D17-51AC-609C-FB10-A2EFE1231A2B}|ContatosService.Domain\\ContatosService.Domain.csproj|solutionrelative:contatosservice.domain\\entities\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E74D17-51AC-609C-FB10-A2EFE1231A2B}|ContatosService.Domain\\ContatosService.Domain.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.domain\\interfaces\\icontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E74D17-51AC-609C-FB10-A2EFE1231A2B}|ContatosService.Domain\\ContatosService.Domain.csproj|solutionrelative:contatosservice.domain\\interfaces\\icontatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC179B-5AA6-711D-753A-D78C8EA47F72}|ContatosService.Application\\ContatosService.Application.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.application\\interfaces\\icontatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC179B-5AA6-711D-753A-D78C8EA47F72}|ContatosService.Application\\ContatosService.Application.csproj|solutionrelative:contatosservice.application\\interfaces\\icontatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06A75F8-4FBB-23EA-0318-54379680D46E}|ContatosService.API\\ContatosService.API.csproj|d:\\@estudoc#\\contatos-service-ddd\\contatos-service-ddd\\contatosservice.api\\controllers\\contatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C06A75F8-4FBB-23EA-0318-54379680D46E}|ContatosService.API\\ContatosService.API.csproj|solutionrelative:contatosservice.api\\controllers\\contatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContatosController.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.API\\Controllers\\ContatosController.cs",
+              "RelativeDocumentMoniker": "ContatosService.API\\Controllers\\ContatosController.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.API\\Controllers\\ContatosController.cs",
+              "RelativeToolTip": "ContatosService.API\\Controllers\\ContatosController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:46:22.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IContatoService.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Application\\Interfaces\\IContatoService.cs",
+              "RelativeDocumentMoniker": "ContatosService.Application\\Interfaces\\IContatoService.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Application\\Interfaces\\IContatoService.cs",
+              "RelativeToolTip": "ContatosService.Application\\Interfaces\\IContatoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:26:40.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContatoService.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Application\\Services\\ContatoService.cs",
+              "RelativeDocumentMoniker": "ContatosService.Application\\Services\\ContatoService.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Application\\Services\\ContatoService.cs",
+              "RelativeToolTip": "ContatosService.Application\\Services\\ContatoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:26:49.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IContatoRepository.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Domain\\Interfaces\\IContatoRepository.cs",
+              "RelativeDocumentMoniker": "ContatosService.Domain\\Interfaces\\IContatoRepository.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Domain\\Interfaces\\IContatoRepository.cs",
+              "RelativeToolTip": "ContatosService.Domain\\Interfaces\\IContatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T00:39:03.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContatoRepository.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Infrastructure\\Repositories\\ContatoRepository.cs",
+              "RelativeDocumentMoniker": "ContatosService.Infrastructure\\Repositories\\ContatoRepository.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Infrastructure\\Repositories\\ContatoRepository.cs",
+              "RelativeToolTip": "ContatosService.Infrastructure\\Repositories\\ContatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:05:40.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contato.cs",
+              "DocumentMoniker": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Domain\\Entities\\Contato.cs",
+              "RelativeDocumentMoniker": "ContatosService.Domain\\Entities\\Contato.cs",
+              "ToolTip": "D:\\@estudoC#\\contatos-service-ddd\\contatos-service-ddd\\ContatosService.Domain\\Entities\\Contato.cs",
+              "RelativeToolTip": "ContatosService.Domain\\Entities\\Contato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T00:37:56.175Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

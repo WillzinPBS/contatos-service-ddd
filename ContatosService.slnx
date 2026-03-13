@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ContatosService.API/ContatosService.API.csproj" />
+  <Project Path="ContatosService.Application/ContatosService.Application.csproj" />
+  <Project Path="ContatosService.Domain/ContatosService.Domain.csproj" />
+  <Project Path="ContatosService.Infrastructure/ContatosService.Infrastructure.csproj" />
+  <Project Path="ContatosService.Tests/ContatosService.Tests.csproj" />
+</Solution>
